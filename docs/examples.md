@@ -108,6 +108,25 @@ Positioning target: Platform Lead for a mid-size B2B software team.
 5. Close one credential gap by completing a systems-design review packet and recording lessons in `planning/quarterly-review-2026-q3.md`.
 ```
 
+## Numbers ledger and JD evidence audit
+
+```markdown
+# profiles/numbers.md (synthetic excerpt)
+
+| Metric | Exact value | Presentation value | Definition & window | Attribution |
+|--------|-------------|--------------------|---------------------|-------------|
+| Duplicate alert reduction | 43.2% → 12.1% | ~43% → ~12% | Q1–Q2 weekly alert logs | Platform squad (5 people) |
+| Platform squad size | 5 | 5 (exact) | Direct project roster | Personal lead |
+| Zero P0 incidents | Unverified | Disallowed until ops audit | Missing formal audit log | — |
+
+# JD claim-by-claim evidence audit
+
+| JD requirement | What we can prove today | What is missing / fix before sending |
+|----------------|-------------------------|--------------------------------------|
+| Cross-functional incident leadership | Led 5-person squad redesigning alert routing across eng & support | Keep "owned workflow design"; do not claim org-wide VP mandate |
+| Multi-region active-active failover | Confirmed non-experience in `skills.md` | Do not write into resume; prepare candid ramp-up script |
+```
+
 ## How to use these examples
 
 The useful pattern is not the exact wording. It is the separation of source facts, generated drafts, interview stories, verification evidence, and quarterly planning. That separation lets the AI agent improve outputs over time without turning every application into a one-off rewrite.

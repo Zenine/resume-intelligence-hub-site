@@ -26,6 +26,7 @@
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -33,7 +34,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -58,11 +61,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | 定位鎖：目標職位、職級、領域、強調點、弱化點、已開啟軌道，以及 AI agent 的運行規則。 |
 | `profiles/master.md` | 招聘用職涯事實來源：職位、職責範圍、成就、指標、專案、教育經歷和公開連結。 |
-| `profiles/skills.md` | 能力矩陣，包括 T 型 / π 型深度、目標位子差距、工具、領域和證書。 |
-| `profiles/stories.md` | 面試用 STAR 故事。它和事實檔案分開，方便重複使用敘事而不重寫證據。 |
+| `profiles/numbers.md` | 數字事實層：精確值、統計口徑、時間窗、證據來源和禁用清單；對外履歷依兩層制規則呈現。 |
+| `profiles/skills.md` | 能力矩陣，包括 T 型 / π 型深度、目標位子差距、工具、領域、證書，以及「本人確認無經驗」負向邊界表。 |
+| `profiles/stories.md` | 面試用 STAR 故事（重大架構或決策故事補 Reflection），和事實檔案分開，方便重複使用敘事而不重寫證據。 |
 | `profiles/research.md` | 研究軌來源：論文、專利、研究計畫、標準、研究方向、學術服務和指導經歷。 |
 | `jobs/market-watch/` | 目標公司、即時 JD shortlist、內推路徑和差距計畫快照。 |
-| `jobs/applications/` | 每次投遞一個帶日期的資料夾，例如 `company-role-2026-06-07/`，保存 JD、生成履歷、求職信和面試準備。 |
+| `jobs/applications/` | 三表投遞台帳 `tracker.md`（正式投遞、被動觸達、候選池），加每次投遞一個帶日期的資料夾（如 `company-role-2026-06-07/`），保存 JD、生成履歷、求職信和面試準備。 |
+| `verification/privacy-policy.md` | 四級隱私與揭露分級規範（L1 公開至 L4 高敏原件）及匯出前防洩漏檢查規則。 |
 | `verification/references.md` | 敏感原件的路徑引用索引。它記錄證據在哪裡，但不把證據複製進 Git。 |
 | `verification/{date}-web-check.md` | 承重聲明的公開資料交叉查核紀錄。 |
 | `credential-applications/` | 職稱、執業資質、board 或晉升申報的證據矩陣和寫作包。 |
@@ -92,7 +97,7 @@ career-hub/
 
 | 輸入 | 輸出 |
 |---|---|
-| 文字、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；以及相關查核引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、可選的 `cover.md`，以及初版 `prep.md`。 |
+| 文字、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（含無經驗邊界）；`AGENTS.md`；以及相關查核引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（遵守數字兩層制與限定詞紀律）、可選的 `cover.md`、初版 `prep.md`，並更新 `tracker.md`。 |
 
 履歷從源檔案重新生成，不從舊履歷改寫。
 

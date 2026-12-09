@@ -191,6 +191,25 @@ Positioning target: Platform Lead for a mid-size B2B software team.
 5. Close one credential gap by completing a systems-design review packet and recording lessons in `planning/quarterly-review-2026-q3.md`.
 ```
 
+## Numbers ledger and JD evidence audit
+
+```markdown
+# profiles/numbers.md (synthetic excerpt)
+
+| Metric | Exact value | Presentation value | Definition & window | Attribution |
+|--------|-------------|--------------------|---------------------|-------------|
+| Duplicate alert reduction | 43.2% → 12.1% | ~43% → ~12% | Q1–Q2 weekly alert logs | Platform squad (5 people) |
+| Platform squad size | 5 | 5 (exact) | Direct project roster | Personal lead |
+| Zero P0 incidents | Unverified | Disallowed until ops audit | Missing formal audit log | — |
+
+# JD claim-by-claim evidence audit
+
+| JD requirement | What we can prove today | What is missing / fix before sending |
+|----------------|-------------------------|--------------------------------------|
+| Cross-functional incident leadership | Led 5-person squad redesigning alert routing across eng & support | Keep "owned workflow design"; do not claim org-wide VP mandate |
+| Multi-region active-active failover | Confirmed non-experience in `skills.md` | Do not write into resume; prepare candid ramp-up script |
+```
+
 ## How to use these examples
 
 The useful pattern is not the exact wording. It is the separation of source facts, generated drafts, interview stories, verification evidence, and quarterly planning. That separation lets the AI agent improve outputs over time without turning every application into a one-off rewrite.
@@ -571,7 +590,7 @@ Choose Chinese or English at bootstrap, then don't mix. The templates, AI instru
 
 ## 11. Attribution is part of the evidence
 
-High-stakes materials need more than impressive numbers. Separate personal ownership, team outcomes, company-wide metrics, quotes, pipeline, forecasts, and realized revenue. The hub should preserve those boundaries so a strong claim stays both persuasive and defensible.
+High-stakes materials need more than impressive numbers. Separate personal ownership, team outcomes, company-wide metrics, quotes, pipeline, forecasts, and realized revenue — and never upgrade verified qualifiers (`contributed` → `led`). Keep exact numbers and provenance in `profiles/numbers.md`, round measured ratios with `~` on outgoing resumes while keeping countable facts exact, and record confirmed non-experience in `profiles/skills.md` so the AI never embellishes adjacent work.
 
 ---
 
@@ -666,8 +685,8 @@ The skill itself lives in the separate [`Zenine/resume-intelligence-hub`](https:
 
 | Layer | Source | Version baseline | Notes |
 | --- | --- | --- | --- |
-| Site layer | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | From local `git rev-parse --short HEAD`. The working tree has uncommitted changes, so this is the committed baseline only. |
-| Skill repo | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | Remote `main` / published release tags | The skill repo is not checked out locally in the current machine context. Do not infer or invent a local skill commit; use the remote repo and release tags as the source of truth. |
+| Site layer | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | Updated on 2026-12-09 alongside the two-layer numbers, 4-tier privacy, and negative-boundary sync. |
+| Skill repo | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c` (`main`) | Includes `profiles/numbers.md`, `verification/privacy-policy.md`, `jobs/applications/tracker.md`, confirmed non-experience boundaries, STAR+Reflection, and Odyssey planning. |
 
 ## Regeneration Policy
 
@@ -708,6 +727,7 @@ The exact language of folder names depends on the bootstrap language, but the sh
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -715,7 +735,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -740,11 +762,13 @@ Optional folders are created only when the user needs them:
 |---|---|
 | `AGENTS.md` | The positioning lock: target role, seniority, field, emphasis, de-emphasis, enabled tracks, and operating rules for AI agents. |
 | `profiles/master.md` | Factual career source for recruitment: roles, scope, achievements, metrics, projects, education, and public links. |
-| `profiles/skills.md` | Capability matrix, including T-shaped / pi-shaped depth, target-seat gaps, tools, domains, and certifications. |
-| `profiles/stories.md` | STAR stories for interviews. It stays separate from factual profile data so narratives can be reused without rewriting evidence. |
+| `profiles/numbers.md` | Fact layer for numbers: exact values, definitions, time windows, evidence sources, and disallowed claims. Outgoing resumes apply the two-layer presentation rule. |
+| `profiles/skills.md` | Capability matrix, including T-shaped / pi-shaped depth, target-seat gaps, tools, domains, certifications, and a "Confirmed non-experience" boundary table. |
+| `profiles/stories.md` | STAR (+ Reflection for major architecture/decision stories) narratives for interviews, kept separate from factual profile data. |
 | `profiles/research.md` | Research-track source: publications, patents, funded projects, standards, research directions, service, and mentorship. |
 | `jobs/market-watch/` | Target companies, live JD shortlists, warm intro paths, and gap-plan snapshots. |
-| `jobs/applications/` | One dated folder per application, such as `company-role-2026-06-07/`, containing the JD, generated resume, cover letter, and interview prep. |
+| `jobs/applications/` | Three-table `tracker.md` (formal applications, inbound outreach, watchlist) plus one dated folder per application (`company-role-2026-06-07/`) containing the JD, generated resume, cover letter, and interview prep. |
+| `verification/privacy-policy.md` | Four-tier privacy and disclosure policy (L1 Public to L4 High-sensitivity originals) plus pre-export leak rules. |
 | `verification/references.md` | Path-reference index for sensitive originals. It records where evidence lives without copying that evidence into Git. |
 | `verification/{date}-web-check.md` | Public-source cross-check logs for load-bearing claims. |
 | `credential-applications/` | Evidence matrices and writing packets for credential, licensing, board, or promotion applications. |
@@ -774,7 +798,7 @@ This workflow finds the right seats before the hub tailors a resume to one of th
 
 | Input | Output |
 |---|---|
-| A JD as text, URL, or PDF; `profiles/master.md`; `profiles/skills.md`; `AGENTS.md`; and relevant verification references. | `jobs/applications/{company}-{role}-{date}/jd.md`, `resume.md`, optional `cover.md`, and starter `prep.md`. |
+| A JD as text, URL, or PDF; `profiles/master.md`; `profiles/numbers.md`; `profiles/skills.md` (including confirmed non-experience); `AGENTS.md`; and relevant verification references. | `jobs/applications/{company}-{role}-{date}/jd.md`, `resume.md` (following two-layer number and qualifier rules), optional `cover.md`, starter `prep.md`, and an updated `tracker.md` entry. |
 
 The resume is regenerated from source profile data, not rewritten from an old resume.
 
@@ -981,6 +1005,25 @@ career-hub/
 3. 在 2026-09-10 前，把三个最强的可靠性成就改写成 STAR 故事，并补齐已核查的归因边界。
 4. 在 2026-09-30 前搜集 12 个 Platform Lead 或 Staff Platform Engineer JD，并按职责范围、团队规模和所需证据打标签。
 5. 完成一份系统设计复盘包，关闭一个资质差距，并把经验写入 `planning/quarterly-review-2026-q3.md`。
+```
+
+## 数字事实层与 JD 证据对照
+
+```markdown
+# profiles/numbers.md（脱敏样例）
+
+| 指标项 | 精确值 | 呈现建议 | 口径与时间窗 | 归属边界 |
+|--------|--------|----------|--------------|----------|
+| 重复告警占比下降 | 43.2% → 12.1% | 约 43% → 约 12% | Q1–Q2 每周告警日志 | 5 人平台小组共同交付 |
+| 平台小组人数 | 5 人 | 5 人（精确） | 项目花名册 | 个人直接负责 |
+| 零 P0 事故 | 未核验 | 补证前禁用 | 缺少正式运维审计报告 | — |
+
+# JD 逐项证据对照
+
+| JD 要求 | 现在能说什么 | 还缺什么 / 投递前先修正 |
+|---------|--------------|------------------------|
+| 跨部门事故治理主导 | 带领 5 人小组打通研发与支持告警分流 | 写「负责流程设计与推进」，不写成公司级高层授权 |
+| 多活容灾架构落地 | 已在 `skills.md` 标为「本人确认无经验」 | 不写入简历，准备坦诚的迁移学习话术 |
 ```
 
 ## 如何使用这些样例
@@ -1374,7 +1417,7 @@ Lighthouse 审计放在单独的 pull request 和定时 workflow 中。阈值刻
 
 ## 11. 归因也是证据的一部分
 
-高风险材料不能只追求数字好看。个人直接负责、团队成果、公司整体指标、报价、储备商机、预测、已确认营收要分清楚。Hub 要保留这些边界，让强主张既有说服力，也经得起核查。
+高风险材料不能只追求数字好看。个人直接负责、团队成果、公司整体指标、报价、储备商机、预测、已确认营收要分清楚；经核查的限定词（如 `参与` / `协助`）禁止在润色中升级为 `主导`。用 `profiles/numbers.md` 实行数字两层制（事实层存精确值与口径，简历层对测量比率降精度加「约」、可点数事实保持精确），并在 `profiles/skills.md` 显式列出「本人确认无经验」边界，防止 AI 把相邻经验润色成核心能力。
 
 ---
 
@@ -1469,8 +1512,8 @@ skill 本体位于独立的 [`Zenine/resume-intelligence-hub`](https://github.co
 
 | 层 | 来源 | 版本基线 | 说明 |
 | --- | --- | --- | --- |
-| 站点层 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | 来自本地 `git rev-parse --short HEAD`。当前工作树有未提交改动，所以这里只表示已提交基线。 |
-| skill 仓库 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | 远端 `main` / 已发布 tag | 当前机器上下文中没有本地检出 skill 仓库。不要推断或编造本地 skill commit；以远端仓库和发布 tag 作为单一事实来源。 |
+| 站点层 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 随数字两层制、四级隐私分级与负向边界同步更新。 |
+| skill 仓库 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | 已纳入 `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、无经验负向边界、STAR+Reflection 与奥德赛三路径规划。 |
 
 ## 再生成策略
 
@@ -1511,6 +1554,7 @@ skill 本体位于独立的 [`Zenine/resume-intelligence-hub`](https://github.co
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -1518,7 +1562,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -1543,11 +1589,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | 定位锁：目标岗位、职级、领域、强调点、弱化点、已开启轨道，以及 AI agent 的运行规则。 |
 | `profiles/master.md` | 招聘用职业事实来源：岗位、职责范围、成就、指标、项目、教育经历和公开链接。 |
-| `profiles/skills.md` | 能力矩阵，包括 T 型 / π 型深度、目标座位差距、工具、领域和证书。 |
-| `profiles/stories.md` | 面试用 STAR 故事。它和事实档案分开，方便复用叙事而不重写证据。 |
+| `profiles/numbers.md` | 数字事实层：精确值、统计口径、时间窗、证据来源和禁用清单；对外简历按两层制规则呈现。 |
+| `profiles/skills.md` | 能力矩阵，包括 T 型 / π 型深度、目标座位差距、工具、领域、证书，以及「本人确认无经验」负向边界表。 |
+| `profiles/stories.md` | 面试用 STAR 故事（重大架构或决策故事补 Reflection），和事实档案分开，方便复用叙事而不重写证据。 |
 | `profiles/research.md` | 科研线来源：论文、专利、课题、标准、研究方向、学术服务和指导经历。 |
 | `jobs/market-watch/` | 目标公司、实时 JD shortlist、内推路径和差距计划快照。 |
-| `jobs/applications/` | 每次投递一个带日期的文件夹，例如 `company-role-2026-06-07/`，保存 JD、生成简历、求职信和面试准备。 |
+| `jobs/applications/` | 三表投递台账 `tracker.md`（正式投递、被动触达、候选池），加每次投递一个带日期的文件夹（如 `company-role-2026-06-07/`），保存 JD、生成简历、求职信和面试准备。 |
+| `verification/privacy-policy.md` | 四级隐私与披露分级规范（L1 公开至 L4 高敏原件）及导出前防泄漏检查规则。 |
 | `verification/references.md` | 敏感原件的路径引用索引。它记录证据在哪里，但不把证据复制进 Git。 |
 | `verification/{date}-web-check.md` | 承重声明的公开资料交叉核查记录。 |
 | `credential-applications/` | 职称、执业资质、board 或晋升申报的证据矩阵和写作包。 |
@@ -1577,7 +1625,7 @@ career-hub/
 
 | 输入 | 输出 |
 |---|---|
-| 文本、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；以及相关核查引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、可选的 `cover.md`，以及初版 `prep.md`。 |
+| 文本、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（含无经验边界）；`AGENTS.md`；以及相关核查引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（遵守数字两层制与限定词纪律）、可选的 `cover.md`、初版 `prep.md`，并更新 `tracker.md`。 |
 
 简历从源档案重新生成，不从旧简历改写。
 
@@ -1784,6 +1832,25 @@ career-hub/
 3. 2026-09-10 までに、最も強い信頼性実績 3 件を STAR ストーリーに変換し、検証済みの帰属境界を補う。
 4. 2026-09-30 までに、Platform Lead または Staff Platform Engineer の JD を 12 件収集し、スコープ、チーム規模、必要エビデンスでタグ付けする。
 5. システム設計レビュー用パケットを完成させて資格ギャップを 1 つ閉じ、学びを `planning/quarterly-review-2026-q3.md` に記録する。
+```
+
+## 数値台帳と JD エビデンス照合
+
+```markdown
+# profiles/numbers.md（合成サンプル）
+
+| 指標 | 正確値 | 履歴書表記 | 定義・期間 | 帰属境界 |
+|------|--------|------------|------------|----------|
+| 重複アラート比率削減 | 43.2% → 12.1% | 約 43% → 約 12% | Q1–Q2 週次ログ | 5 人チーム成果 |
+| プラットフォームチーム規模 | 5 名 | 5 名（正確） | プロジェクト名簿 | 個人リード |
+| P0 障害ゼロ | 未検証 | 監査証跡まで使用禁止 | 正式監査ログなし | — |
+
+# JD 項目別エビデンス照合
+
+| JD 要件 | 現時点で言えること | 不足点 / 応募前の修正 |
+|---------|--------------------|----------------------|
+| 部門横断インシデント主導 | 5 人チームで開発・サポート間の通知経路を再設計 | 「設計と推進を担当」に留め、全社権限とは書かない |
+| マルチリージョン構成 | `skills.md` で未経験確認済み | 履歴書には書かず、面接では率直に立ち上げ方針を説明 |
 ```
 
 ## これらのサンプルの使い方
@@ -2162,7 +2229,7 @@ Lighthouse や視覚テストで明確な layout shift、アイコン flash、fe
 
 ## 11. 帰属もエビデンスの一部
 
-重要な書類では、数字が大きいだけでは足りない。個人の責任、チーム成果、会社全体の指標、見積、パイプライン、予測、確定売上を分けて扱う。ハブはこの境界を保ち、強い主張を説得力があり検証可能なものにする。
+重要な書類では、数字が大きいだけでは足りない。個人の責任、チーム成果、会社全体の指標、見積、パイプライン、予測、確定売上を分け、検証済みの限定語（`関与` → `主導`）を推敲で格上げしない。`profiles/numbers.md` で二層数値管理を行い（事実層は正確値と根拠、履歴書層は計測比率を丸めて「約」を付し、可算事実は正確に保つ）、`profiles/skills.md` に未経験確認済みの境界を明記して AI の過剰な脚色を防ぐ。
 
 ---
 
@@ -2257,8 +2324,8 @@ skill 本体は別リポジトリの [`Zenine/resume-intelligence-hub`](https://
 
 | レイヤー | ソース | バージョン基準 | 注記 |
 | --- | --- | --- | --- |
-| サイトレイヤー | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | ローカルの `git rev-parse --short HEAD` による値。現在の作業ツリーには未コミット変更があるため、これはコミット済み基準のみを示す。 |
-| skill リポジトリ | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | リモート `main` / 公開済み tag | 現在のマシンコンテキストでは skill リポジトリはローカルにチェックアウトされていない。ローカル skill commit を推測または捏造せず、リモートリポジトリとリリース tag を単一の信頼できる情報源とする。 |
+| サイトレイヤー | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 に二層数値管理・4 段階プライバシー・未経験境界の同期に合わせて更新。 |
+| skill リポジトリ | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、未経験境界、STAR+Reflection、オデッセイ計画を収録。 |
 
 ## 再生成ポリシー
 
@@ -2299,6 +2366,7 @@ skill 本体は別リポジトリの [`Zenine/resume-intelligence-hub`](https://
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -2306,7 +2374,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -2331,11 +2401,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | ポジショニングロック：目標ロール、シニアリティ、分野、強調点、弱める点、有効なトラック、AI エージェントの運用ルール。 |
 | `profiles/master.md` | 採用向けのキャリア事実ソース：職歴、スコープ、成果、指標、プロジェクト、学歴、公開リンク。 |
-| `profiles/skills.md` | 能力マトリクス。T 型 / π 型の深さ、目標ポジションとの差分、ツール、ドメイン、資格を含む。 |
-| `profiles/stories.md` | 面接用 STAR ストーリー。事実データとは分離し、証拠を書き換えずにナラティブを再利用できるようにする。 |
+| `profiles/numbers.md` | 数値の事実層：正確値、定義、対象期間、根拠ソース、使用禁止リスト。出力履歴書には二層数値ルールを適用する。 |
+| `profiles/skills.md` | 能力マトリクス。T 型 / π 型の深さ、目標ポジションとの差分、ツール、ドメイン、資格に加え、「未経験確認済み」境界表を含む。 |
+| `profiles/stories.md` | 面接用 STAR ストーリー（重要な設計・意思決定には Reflection を付記）。事実データとは分離して管理する。 |
 | `profiles/research.md` | リサーチトラックのソース：論文、特許、資金獲得プロジェクト、標準、研究方向、学術サービス、メンタリング。 |
 | `jobs/market-watch/` | 目標企業、ライブ JD ショートリスト、リファラル経路、ギャップ計画スナップショット。 |
-| `jobs/applications/` | 応募ごとに日付付きフォルダを 1 つ置く。例：`company-role-2026-06-07/`。JD、生成履歴書、カバーレター、面接準備を保存する。 |
+| `jobs/applications/` | 3 表構成の `tracker.md`（正式応募 / スカウト受信 / 候補リスト）と、応募ごとの日付付きフォルダ（例：`company-role-2026-06-07/`）。 |
+| `verification/privacy-policy.md` | 4 段階プライバシー分類ポリシー（L1 公開〜L4 機密原本）と出力前の情報漏洩チェック基準。 |
 | `verification/references.md` | 機密原本のパス参照インデックス。証拠の場所を記録するが、証拠自体を Git にコピーしない。 |
 | `verification/{date}-web-check.md` | 重要な主張の公開情報源クロスチェックログ。 |
 | `credential-applications/` | 資格、ライセンス、board、昇進応募のエビデンスマトリクスとライティングパケット。 |
@@ -2365,7 +2437,7 @@ career-hub/
 
 | 入力 | 出力 |
 |---|---|
-| テキスト、URL、PDF の JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；関連する検証参照。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、任意の `cover.md`、初期版 `prep.md`。 |
+| テキスト、URL、PDF の JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（未経験境界を含む）；`AGENTS.md`；関連する検証参照。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（二層数値・限定語規律に準拠）、任意の `cover.md`、初期版 `prep.md`、`tracker.md` の更新。 |
 
 履歴書はソースプロフィールデータから再生成し、古い履歴書を書き換えて作らない。
 
@@ -2572,6 +2644,25 @@ career-hub/
 3. 在 2026-09-10 前，把三個最強的可靠性成就改寫成 STAR 故事，並補齊已查核的歸因邊界。
 4. 在 2026-09-30 前蒐集 12 個 Platform Lead 或 Staff Platform Engineer JD，並按職責範圍、團隊規模和所需證據打標籤。
 5. 完成一份系統設計複盤包，關閉一個資質差距，並把經驗寫入 `planning/quarterly-review-2026-q3.md`。
+```
+
+## 數字事實層與 JD 證據對照
+
+```markdown
+# profiles/numbers.md（去識別化樣例）
+
+| 指標項 | 精確值 | 呈現建議 | 口徑與時間窗 | 歸屬邊界 |
+|--------|--------|----------|--------------|----------|
+| 重複告警占比下降 | 43.2% → 12.1% | 約 43% → 約 12% | Q1–Q2 每週告警日誌 | 5 人平台小組共同交付 |
+| 平台小組人數 | 5 人 | 5 人（精確） | 專案名冊 | 個人直接負責 |
+| 零 P0 事故 | 未查核 | 補證前禁用 | 缺少正式維運稽核報告 | — |
+
+# JD 逐項證據對照
+
+| JD 要求 | 現在能說什麼 | 還缺什麼 / 投遞前先修正 |
+|---------|--------------|------------------------|
+| 跨部門事故治理主導 | 帶領 5 人小組打通研發與支援告警分流 | 寫「負責流程設計與推進」，不寫成公司級高層授權 |
+| 多活容災架構落地 | 已在 `skills.md` 標為「本人確認無經驗」 | 不寫入履歷，準備坦誠的遷移學習話術 |
 ```
 
 ## 如何使用這些樣例
@@ -2961,7 +3052,7 @@ Lighthouse 審計放在單獨的 pull request 和定時 workflow 中。閾值刻
 
 ## 11. 歸因也是證據的一部分
 
-高風險材料不能只追求數字好看。個人直接負責、團隊成果、公司整體指標、報價、儲備商機、預測、已確認營收要分清楚。Hub 要保留這些邊界，讓強主張既有說服力，也經得起查核。
+高風險材料不能只追求數字好看。個人直接負責、團隊成果、公司整體指標、報價、儲備商機、預測、已確認營收要分清楚；經查核的限定詞（如 `參與` / `協助`）禁止在潤飾中升級為 `主導`。用 `profiles/numbers.md` 實行數字兩層制（事實層存精確值與口徑，履歷層對測量比率降精度加「約」、可點數事實保持精確），並在 `profiles/skills.md` 明確列出「本人確認無經驗」邊界，防止 AI 把相鄰經驗潤飾成核心能力。
 
 ---
 
@@ -3056,8 +3147,8 @@ skill 本體位於獨立的 [`Zenine/resume-intelligence-hub`](https://github.co
 
 | 層 | 來源 | 版本基線 | 說明 |
 | --- | --- | --- | --- |
-| 站點層 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | 來自本機 `git rev-parse --short HEAD`。目前工作樹有未提交改動，所以這裡只表示已提交基線。 |
-| skill 儲存庫 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | 遠端 `main` / 已發布 tag | 目前機器上下文中沒有本機檢出 skill 儲存庫。不要推斷或編造本機 skill commit；以遠端儲存庫和發布 tag 作為單一事實來源。 |
+| 站點層 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 隨數字兩層制、四級隱私分級與負向邊界同步更新。 |
+| skill 儲存庫 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | 已納入 `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、無經驗負向邊界、STAR+Reflection 與奧德賽三路徑規劃。 |
 
 ## 再生成策略
 
@@ -3098,6 +3189,7 @@ skill 本體位於獨立的 [`Zenine/resume-intelligence-hub`](https://github.co
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -3105,7 +3197,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -3130,11 +3224,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | 定位鎖：目標職位、職級、領域、強調點、弱化點、已開啟軌道，以及 AI agent 的運行規則。 |
 | `profiles/master.md` | 招聘用職涯事實來源：職位、職責範圍、成就、指標、專案、教育經歷和公開連結。 |
-| `profiles/skills.md` | 能力矩陣，包括 T 型 / π 型深度、目標位子差距、工具、領域和證書。 |
-| `profiles/stories.md` | 面試用 STAR 故事。它和事實檔案分開，方便重複使用敘事而不重寫證據。 |
+| `profiles/numbers.md` | 數字事實層：精確值、統計口徑、時間窗、證據來源和禁用清單；對外履歷依兩層制規則呈現。 |
+| `profiles/skills.md` | 能力矩陣，包括 T 型 / π 型深度、目標位子差距、工具、領域、證書，以及「本人確認無經驗」負向邊界表。 |
+| `profiles/stories.md` | 面試用 STAR 故事（重大架構或決策故事補 Reflection），和事實檔案分開，方便重複使用敘事而不重寫證據。 |
 | `profiles/research.md` | 研究軌來源：論文、專利、研究計畫、標準、研究方向、學術服務和指導經歷。 |
 | `jobs/market-watch/` | 目標公司、即時 JD shortlist、內推路徑和差距計畫快照。 |
-| `jobs/applications/` | 每次投遞一個帶日期的資料夾，例如 `company-role-2026-06-07/`，保存 JD、生成履歷、求職信和面試準備。 |
+| `jobs/applications/` | 三表投遞台帳 `tracker.md`（正式投遞、被動觸達、候選池），加每次投遞一個帶日期的資料夾（如 `company-role-2026-06-07/`），保存 JD、生成履歷、求職信和面試準備。 |
+| `verification/privacy-policy.md` | 四級隱私與揭露分級規範（L1 公開至 L4 高敏原件）及匯出前防洩漏檢查規則。 |
 | `verification/references.md` | 敏感原件的路徑引用索引。它記錄證據在哪裡，但不把證據複製進 Git。 |
 | `verification/{date}-web-check.md` | 承重聲明的公開資料交叉查核紀錄。 |
 | `credential-applications/` | 職稱、執業資質、board 或晉升申報的證據矩陣和寫作包。 |
@@ -3164,7 +3260,7 @@ career-hub/
 
 | 輸入 | 輸出 |
 |---|---|
-| 文字、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；以及相關查核引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、可選的 `cover.md`，以及初版 `prep.md`。 |
+| 文字、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（含無經驗邊界）；`AGENTS.md`；以及相關查核引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（遵守數字兩層制與限定詞紀律）、可選的 `cover.md`、初版 `prep.md`，並更新 `tracker.md`。 |
 
 履歷從源檔案重新生成，不從舊履歷改寫。
 

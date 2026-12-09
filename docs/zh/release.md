@@ -12,8 +12,8 @@ skill 本体位于独立的 [`Zenine/resume-intelligence-hub`](https://github.co
 
 | 层 | 来源 | 版本基线 | 说明 |
 | --- | --- | --- | --- |
-| 站点层 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | 来自本地 `git rev-parse --short HEAD`。当前工作树有未提交改动，所以这里只表示已提交基线。 |
-| skill 仓库 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | 远端 `main` / 已发布 tag | 当前机器上下文中没有本地检出 skill 仓库。不要推断或编造本地 skill commit；以远端仓库和发布 tag 作为单一事实来源。 |
+| 站点层 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 随数字两层制、四级隐私分级与负向边界同步更新。 |
+| skill 仓库 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | 已纳入 `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、无经验负向边界、STAR+Reflection 与奥德赛三路径规划。 |
 
 ## 再生成策略
 

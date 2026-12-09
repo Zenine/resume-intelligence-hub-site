@@ -18,6 +18,7 @@ The exact language of folder names depends on the bootstrap language, but the sh
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -25,7 +26,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -50,11 +53,13 @@ Optional folders are created only when the user needs them:
 |---|---|
 | `AGENTS.md` | The positioning lock: target role, seniority, field, emphasis, de-emphasis, enabled tracks, and operating rules for AI agents. |
 | `profiles/master.md` | Factual career source for recruitment: roles, scope, achievements, metrics, projects, education, and public links. |
-| `profiles/skills.md` | Capability matrix, including T-shaped / pi-shaped depth, target-seat gaps, tools, domains, and certifications. |
-| `profiles/stories.md` | STAR stories for interviews. It stays separate from factual profile data so narratives can be reused without rewriting evidence. |
+| `profiles/numbers.md` | Fact layer for numbers: exact values, definitions, time windows, evidence sources, and disallowed claims. Outgoing resumes apply the two-layer presentation rule. |
+| `profiles/skills.md` | Capability matrix, including T-shaped / pi-shaped depth, target-seat gaps, tools, domains, certifications, and a "Confirmed non-experience" boundary table. |
+| `profiles/stories.md` | STAR (+ Reflection for major architecture/decision stories) narratives for interviews, kept separate from factual profile data. |
 | `profiles/research.md` | Research-track source: publications, patents, funded projects, standards, research directions, service, and mentorship. |
 | `jobs/market-watch/` | Target companies, live JD shortlists, warm intro paths, and gap-plan snapshots. |
-| `jobs/applications/` | One dated folder per application, such as `company-role-2026-06-07/`, containing the JD, generated resume, cover letter, and interview prep. |
+| `jobs/applications/` | Three-table `tracker.md` (formal applications, inbound outreach, watchlist) plus one dated folder per application (`company-role-2026-06-07/`) containing the JD, generated resume, cover letter, and interview prep. |
+| `verification/privacy-policy.md` | Four-tier privacy and disclosure policy (L1 Public to L4 High-sensitivity originals) plus pre-export leak rules. |
 | `verification/references.md` | Path-reference index for sensitive originals. It records where evidence lives without copying that evidence into Git. |
 | `verification/{date}-web-check.md` | Public-source cross-check logs for load-bearing claims. |
 | `credential-applications/` | Evidence matrices and writing packets for credential, licensing, board, or promotion applications. |
@@ -84,7 +89,7 @@ This workflow finds the right seats before the hub tailors a resume to one of th
 
 | Input | Output |
 |---|---|
-| A JD as text, URL, or PDF; `profiles/master.md`; `profiles/skills.md`; `AGENTS.md`; and relevant verification references. | `jobs/applications/{company}-{role}-{date}/jd.md`, `resume.md`, optional `cover.md`, and starter `prep.md`. |
+| A JD as text, URL, or PDF; `profiles/master.md`; `profiles/numbers.md`; `profiles/skills.md` (including confirmed non-experience); `AGENTS.md`; and relevant verification references. | `jobs/applications/{company}-{role}-{date}/jd.md`, `resume.md` (following two-layer number and qualifier rules), optional `cover.md`, starter `prep.md`, and an updated `tracker.md` entry. |
 
 The resume is regenerated from source profile data, not rewritten from an old resume.
 

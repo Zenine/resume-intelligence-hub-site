@@ -48,7 +48,7 @@ Choose Chinese or English at bootstrap, then don't mix. The templates, AI instru
 
 ## 11. Attribution is part of the evidence
 
-High-stakes materials need more than impressive numbers. Separate personal ownership, team outcomes, company-wide metrics, quotes, pipeline, forecasts, and realized revenue. The hub should preserve those boundaries so a strong claim stays both persuasive and defensible.
+High-stakes materials need more than impressive numbers. Separate personal ownership, team outcomes, company-wide metrics, quotes, pipeline, forecasts, and realized revenue — and never upgrade verified qualifiers (`contributed` → `led`). Keep exact numbers and provenance in `profiles/numbers.md`, round measured ratios with `~` on outgoing resumes while keeping countable facts exact, and record confirmed non-experience in `profiles/skills.md` so the AI never embellishes adjacent work.
 
 ---
 

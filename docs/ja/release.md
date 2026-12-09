@@ -12,8 +12,8 @@ skill 本体は別リポジトリの [`Zenine/resume-intelligence-hub`](https://
 
 | レイヤー | ソース | バージョン基準 | 注記 |
 | --- | --- | --- | --- |
-| サイトレイヤー | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | ローカルの `git rev-parse --short HEAD` による値。現在の作業ツリーには未コミット変更があるため、これはコミット済み基準のみを示す。 |
-| skill リポジトリ | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | リモート `main` / 公開済み tag | 現在のマシンコンテキストでは skill リポジトリはローカルにチェックアウトされていない。ローカル skill commit を推測または捏造せず、リモートリポジトリとリリース tag を単一の信頼できる情報源とする。 |
+| サイトレイヤー | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 に二層数値管理・4 段階プライバシー・未経験境界の同期に合わせて更新。 |
+| skill リポジトリ | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、未経験境界、STAR+Reflection、オデッセイ計画を収録。 |
 
 ## 再生成ポリシー
 

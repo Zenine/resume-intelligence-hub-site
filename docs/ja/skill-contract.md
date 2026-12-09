@@ -26,6 +26,7 @@
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -33,7 +34,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -58,11 +61,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | ポジショニングロック：目標ロール、シニアリティ、分野、強調点、弱める点、有効なトラック、AI エージェントの運用ルール。 |
 | `profiles/master.md` | 採用向けのキャリア事実ソース：職歴、スコープ、成果、指標、プロジェクト、学歴、公開リンク。 |
-| `profiles/skills.md` | 能力マトリクス。T 型 / π 型の深さ、目標ポジションとの差分、ツール、ドメイン、資格を含む。 |
-| `profiles/stories.md` | 面接用 STAR ストーリー。事実データとは分離し、証拠を書き換えずにナラティブを再利用できるようにする。 |
+| `profiles/numbers.md` | 数値の事実層：正確値、定義、対象期間、根拠ソース、使用禁止リスト。出力履歴書には二層数値ルールを適用する。 |
+| `profiles/skills.md` | 能力マトリクス。T 型 / π 型の深さ、目標ポジションとの差分、ツール、ドメイン、資格に加え、「未経験確認済み」境界表を含む。 |
+| `profiles/stories.md` | 面接用 STAR ストーリー（重要な設計・意思決定には Reflection を付記）。事実データとは分離して管理する。 |
 | `profiles/research.md` | リサーチトラックのソース：論文、特許、資金獲得プロジェクト、標準、研究方向、学術サービス、メンタリング。 |
 | `jobs/market-watch/` | 目標企業、ライブ JD ショートリスト、リファラル経路、ギャップ計画スナップショット。 |
-| `jobs/applications/` | 応募ごとに日付付きフォルダを 1 つ置く。例：`company-role-2026-06-07/`。JD、生成履歴書、カバーレター、面接準備を保存する。 |
+| `jobs/applications/` | 3 表構成の `tracker.md`（正式応募 / スカウト受信 / 候補リスト）と、応募ごとの日付付きフォルダ（例：`company-role-2026-06-07/`）。 |
+| `verification/privacy-policy.md` | 4 段階プライバシー分類ポリシー（L1 公開〜L4 機密原本）と出力前の情報漏洩チェック基準。 |
 | `verification/references.md` | 機密原本のパス参照インデックス。証拠の場所を記録するが、証拠自体を Git にコピーしない。 |
 | `verification/{date}-web-check.md` | 重要な主張の公開情報源クロスチェックログ。 |
 | `credential-applications/` | 資格、ライセンス、board、昇進応募のエビデンスマトリクスとライティングパケット。 |
@@ -92,7 +97,7 @@ career-hub/
 
 | 入力 | 出力 |
 |---|---|
-| テキスト、URL、PDF の JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；関連する検証参照。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、任意の `cover.md`、初期版 `prep.md`。 |
+| テキスト、URL、PDF の JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（未経験境界を含む）；`AGENTS.md`；関連する検証参照。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（二層数値・限定語規律に準拠）、任意の `cover.md`、初期版 `prep.md`、`tracker.md` の更新。 |
 
 履歴書はソースプロフィールデータから再生成し、古い履歴書を書き換えて作らない。
 

@@ -12,8 +12,8 @@ skill 本體位於獨立的 [`Zenine/resume-intelligence-hub`](https://github.co
 
 | 層 | 來源 | 版本基線 | 說明 |
 | --- | --- | --- | --- |
-| 站點層 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | 來自本機 `git rev-parse --short HEAD`。目前工作樹有未提交改動，所以這裡只表示已提交基線。 |
-| skill 儲存庫 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | 遠端 `main` / 已發布 tag | 目前機器上下文中沒有本機檢出 skill 儲存庫。不要推斷或編造本機 skill commit；以遠端儲存庫和發布 tag 作為單一事實來源。 |
+| 站點層 | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | 2026-12-09 隨數字兩層制、四級隱私分級與負向邊界同步更新。 |
+| skill 儲存庫 | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c`（`main`） | 已納入 `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、無經驗負向邊界、STAR+Reflection 與奧德賽三路徑規劃。 |
 
 ## 再生成策略
 

@@ -26,6 +26,7 @@
 career-hub/
 ├── profiles/
 │   ├── master.md
+│   ├── numbers.md
 │   ├── skills.md
 │   ├── stories.md
 │   └── research.md
@@ -33,7 +34,9 @@ career-hub/
 │   ├── templates/
 │   ├── market-watch/
 │   └── applications/
+│       └── tracker.md
 ├── verification/
+│   ├── privacy-policy.md
 │   ├── references.md
 │   └── credentials/
 ├── credential-applications/
@@ -58,11 +61,13 @@ career-hub/
 |---|---|
 | `AGENTS.md` | 定位锁：目标岗位、职级、领域、强调点、弱化点、已开启轨道，以及 AI agent 的运行规则。 |
 | `profiles/master.md` | 招聘用职业事实来源：岗位、职责范围、成就、指标、项目、教育经历和公开链接。 |
-| `profiles/skills.md` | 能力矩阵，包括 T 型 / π 型深度、目标座位差距、工具、领域和证书。 |
-| `profiles/stories.md` | 面试用 STAR 故事。它和事实档案分开，方便复用叙事而不重写证据。 |
+| `profiles/numbers.md` | 数字事实层：精确值、统计口径、时间窗、证据来源和禁用清单；对外简历按两层制规则呈现。 |
+| `profiles/skills.md` | 能力矩阵，包括 T 型 / π 型深度、目标座位差距、工具、领域、证书，以及「本人确认无经验」负向边界表。 |
+| `profiles/stories.md` | 面试用 STAR 故事（重大架构或决策故事补 Reflection），和事实档案分开，方便复用叙事而不重写证据。 |
 | `profiles/research.md` | 科研线来源：论文、专利、课题、标准、研究方向、学术服务和指导经历。 |
 | `jobs/market-watch/` | 目标公司、实时 JD shortlist、内推路径和差距计划快照。 |
-| `jobs/applications/` | 每次投递一个带日期的文件夹，例如 `company-role-2026-06-07/`，保存 JD、生成简历、求职信和面试准备。 |
+| `jobs/applications/` | 三表投递台账 `tracker.md`（正式投递、被动触达、候选池），加每次投递一个带日期的文件夹（如 `company-role-2026-06-07/`），保存 JD、生成简历、求职信和面试准备。 |
+| `verification/privacy-policy.md` | 四级隐私与披露分级规范（L1 公开至 L4 高敏原件）及导出前防泄漏检查规则。 |
 | `verification/references.md` | 敏感原件的路径引用索引。它记录证据在哪里，但不把证据复制进 Git。 |
 | `verification/{date}-web-check.md` | 承重声明的公开资料交叉核查记录。 |
 | `credential-applications/` | 职称、执业资质、board 或晋升申报的证据矩阵和写作包。 |
@@ -92,7 +97,7 @@ career-hub/
 
 | 输入 | 输出 |
 |---|---|
-| 文本、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/skills.md`；`AGENTS.md`；以及相关核查引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`、可选的 `cover.md`，以及初版 `prep.md`。 |
+| 文本、URL 或 PDF 格式的 JD；`profiles/master.md`；`profiles/numbers.md`；`profiles/skills.md`（含无经验边界）；`AGENTS.md`；以及相关核查引用。 | `jobs/applications/{company}-{role}-{date}/jd.md`、`resume.md`（遵守数字两层制与限定词纪律）、可选的 `cover.md`、初版 `prep.md`，并更新 `tracker.md`。 |
 
 简历从源档案重新生成，不从旧简历改写。
 

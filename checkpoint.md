@@ -2,7 +2,7 @@
 project: resume-intelligence-hub-site
 meridian_version: v3.3
 regenerated: 2026-04-21
-last_updated: 2026-06-11
+last_updated: 2026-12-09
 status: complete
 completed_tasks:
   - meridian-regeneration
@@ -13,6 +13,7 @@ completed_tasks:
   - lighthouse-audit
   - internal-link-check
   - odyssey-planning-methodology
+  - skill-governance-guardrails-sync
 external_status:
   google_search_console: verification_meta_configured_external_console_unconfirmed
   indexnow: workflow_ready_requires_INDEXNOW_KEY_secret

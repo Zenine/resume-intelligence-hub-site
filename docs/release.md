@@ -12,8 +12,8 @@ The skill itself lives in the separate [`Zenine/resume-intelligence-hub`](https:
 
 | Layer | Source | Version baseline | Notes |
 | --- | --- | --- | --- |
-| Site layer | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `1b344c2` | From local `git rev-parse --short HEAD`. The working tree has uncommitted changes, so this is the committed baseline only. |
-| Skill repo | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | Remote `main` / published release tags | The skill repo is not checked out locally in the current machine context. Do not infer or invent a local skill commit; use the remote repo and release tags as the source of truth. |
+| Site layer | [`Zenine/resume-intelligence-hub-site`](https://github.com/Zenine/resume-intelligence-hub-site) | `af81b53` | Updated on 2026-12-09 alongside the two-layer numbers, 4-tier privacy, and negative-boundary sync. |
+| Skill repo | [`Zenine/resume-intelligence-hub`](https://github.com/Zenine/resume-intelligence-hub) | `e45123c` (`main`) | Includes `profiles/numbers.md`, `verification/privacy-policy.md`, `jobs/applications/tracker.md`, confirmed non-experience boundaries, STAR+Reflection, and Odyssey planning. |
 
 ## Regeneration Policy
 

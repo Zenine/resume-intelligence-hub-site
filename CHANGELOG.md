@@ -2,6 +2,16 @@
 
 本文件记录 `resume-intelligence-hub-site` 站点层的长期变更。`checkpoint.md` 仍用于 Meridian 再生成流程的会话进度，不替代这里的发布记录。
 
+## 2026-12-09
+
+### 同步 Skill 本体治理护栏与版本映射
+
+- 同步四语言 `skill-contract`：补入 `profiles/numbers.md`、`verification/privacy-policy.md`、`jobs/applications/tracker.md`、无经验负向边界、STAR+Reflection 与数字两层制规则。
+- 同步四语言 `philosophy` 第 11 条：补充数字两层制、限定词不得升级与无经验负向边界原则。
+- 同步四语言 `examples`：新增脱敏的数字事实层与 JD 逐项证据对照样例。
+- 同步四语言 `release`：更新站点层基线（`af81b53`）与 skill 本体基线（`e45123c`）。
+- 重新生成 `llms-full.txt` / `docs/public/llms-full.txt` 并运行 `scripts/verify.sh` 全量校验。
+
 ## 2026-06-11
 
 ### 奥德赛计划与能力补强方法论
